@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://xg2h7j002afa"
-path="res://.godot/imported/background.png-53b4b10e013c5bb3985f287aef194c0d.ctex"
+uid="uid://esuu4aximbn8"
+path="res://.godot/imported/soul_filled_shine.png-ddbaf01a7449c73a7cd9e0b6186fce7c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/UI/mana/background.png"
-dest_files=["res://.godot/imported/background.png-53b4b10e013c5bb3985f287aef194c0d.ctex"]
+source_file="res://assets/UI/mana/soul_filled_shine.png"
+dest_files=["res://.godot/imported/soul_filled_shine.png-ddbaf01a7449c73a7cd9e0b6186fce7c.ctex"]
 
 [params]
 

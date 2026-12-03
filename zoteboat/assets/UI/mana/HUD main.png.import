@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://0fxi6j4327ie"
-path="res://.godot/imported/empty soul.png-2354d1f38dd67d59ffe1abcbd2f541a7.ctex"
+uid="uid://bf6ox25r2563q"
+path="res://.godot/imported/HUD main.png-0e0c46b83a6259f7f9c3a4f6c1286300.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/UI/mana/empty soul.png"
-dest_files=["res://.godot/imported/empty soul.png-2354d1f38dd67d59ffe1abcbd2f541a7.ctex"]
+source_file="res://assets/UI/mana/HUD main.png"
+dest_files=["res://.godot/imported/HUD main.png-0e0c46b83a6259f7f9c3a4f6c1286300.ctex"]
 
 [params]
 

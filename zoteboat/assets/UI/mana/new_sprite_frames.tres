@@ -1,0 +1,39 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://3db3n2uwp4gk"]
+
+[ext_resource type="Texture2D" uid="uid://bf6ox25r2563q" path="res://assets/UI/mana/HUD main.png" id="1_uwswi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcvdi"]
+atlas = ExtResource("1_uwswi")
+region = Rect2(0, 0, 247, 153)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0l6eg"]
+atlas = ExtResource("1_uwswi")
+region = Rect2(247, 0, 247, 153)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1d1px"]
+atlas = ExtResource("1_uwswi")
+region = Rect2(494, 0, 247, 153)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g78vf"]
+atlas = ExtResource("1_uwswi")
+region = Rect2(741, 0, 247, 153)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcvdi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0l6eg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1d1px")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g78vf")
+}],
+"loop": 0,
+"name": &"Normal",
+"speed": 10.0
+}]

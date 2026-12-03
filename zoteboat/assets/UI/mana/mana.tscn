@@ -1,9 +1,9 @@
-[gd_scene format=3 uid="uid://4n2vr8ph3efl"]
+[gd_scene format=3 uid="uid://dtb2t53w1yw31"]
 
-[ext_resource type="Texture2D" uid="uid://xg2h7j002afa" path="res://assets/UI/mana/background.png" id="1_b6kif"]
-[ext_resource type="Script" uid="uid://cmode8orme4xn" path="res://assets/UI/mana/mana.gd" id="1_d87fl"]
-[ext_resource type="Texture2D" uid="uid://1wdgjn2qcw0l" path="res://assets/UI/mana/mana full.png" id="3_d87fl"]
-[ext_resource type="Texture2D" uid="uid://0fxi6j4327ie" path="res://assets/UI/mana/empty soul.png" id="3_uu27v"]
+[ext_resource type="Texture2D" path="res://assets/UI/mana/background.png" id="1_b6kif"]
+[ext_resource type="Script" path="res://assets/UI/mana/mana.gd" id="1_d87fl"]
+[ext_resource type="Texture2D" path="res://assets/UI/mana/mana full.png" id="3_d87fl"]
+[ext_resource type="Texture2D" path="res://assets/UI/mana/empty soul.png" id="3_uu27v"]
 
 [node name="Mana" type="Control" unique_id=1857812126]
 layout_mode = 3

@@ -1,0 +1,192 @@
+[gd_scene format=3 uid="uid://cxntc77c8j7oc"]
+
+[ext_resource type="Script" uid="uid://dshoix7iuloe3" path="res://assets/UI/mana/hud_mana.gd" id="1_tx15x"]
+[ext_resource type="Shader" uid="uid://dp0sp673ef26o" path="res://assets/UI/mana/Mana_ball_texture_shader.gdshader" id="2_1biii"]
+[ext_resource type="Script" uid="uid://d4akw071yqlcs" path="res://assets/UI/mana/mana_visual_settings.gd" id="2_tx15x"]
+[ext_resource type="Texture2D" uid="uid://cuk2t63aws8yy" path="res://assets/UI/mana/soul_orb_full.png" id="3_k8p6i"]
+[ext_resource type="Texture2D" uid="uid://c8b8ue6f2k72c" path="res://assets/UI/mana/soul_full_glow.png" id="4_4whrn"]
+[ext_resource type="Shader" uid="uid://doe73lll8hc12" path="res://assets/UI/mana/Mana_ball_shader.gdshader" id="5_cn66k"]
+[ext_resource type="SpriteFrames" uid="uid://3db3n2uwp4gk" path="res://assets/UI/mana/new_sprite_frames.tres" id="5_dgfs1"]
+[ext_resource type="Shader" uid="uid://i1mlv66mbjgq" path="res://assets/UI/mana/transparant_circle_auto_fade.gdshader" id="7_3l2uv"]
+[ext_resource type="Script" uid="uid://cvc06rs5kx81q" path="res://assets/UI/mana/flash_circle.gd" id="8_v6kkg"]
+[ext_resource type="Script" uid="uid://btcnf47e3nn24" path="res://assets/UI/mana/spawn_pooled_object_component.gd" id="10_xqfb2"]
+[ext_resource type="PackedScene" uid="uid://dmw1uy4t5ssrk" path="res://assets/UI/mana/orb_particles.tscn" id="11_xqfb2"]
+[ext_resource type="Texture2D" uid="uid://esuu4aximbn8" path="res://assets/UI/mana/soul_filled_shine.png" id="12_aebih"]
+
+[sub_resource type="Resource" id="Resource_1biii"]
+script = ExtResource("2_tx15x")
+max_mana_amount = 33
+color = Color(0.45882353, 0.4509804, 0.45490196, 1)
+metadata/_custom_type_script = "uid://d4akw071yqlcs"
+
+[sub_resource type="Resource" id="Resource_tx15x"]
+script = ExtResource("2_tx15x")
+min_mana_amount = 33
+max_mana_amount = 66
+color = Color(1, 1, 1, 1)
+metadata/_custom_type_script = "uid://d4akw071yqlcs"
+
+[sub_resource type="Resource" id="Resource_k8p6i"]
+script = ExtResource("2_tx15x")
+min_mana_amount = 66
+max_mana_amount = 99
+texture = ExtResource("3_k8p6i")
+metadata/_custom_type_script = "uid://d4akw071yqlcs"
+
+[sub_resource type="Resource" id="Resource_4whrn"]
+script = ExtResource("2_tx15x")
+min_mana_amount = 99
+max_mana_amount = 100
+texture = ExtResource("4_4whrn")
+pulsing_lighting = true
+metadata/_custom_type_script = "uid://d4akw071yqlcs"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_tx15x"]
+shader = ExtResource("5_cn66k")
+shader_parameter/fill_ratio = 0.0
+shader_parameter/fill_color = Color(1, 1, 1, 1)
+shader_parameter/bg_color = Color(0.050980393, 0.050980393, 0.07058824, 0)
+shader_parameter/dissable_lights = false
+shader_parameter/light_dir = Vector2(-0.4, -0.4)
+shader_parameter/light_strength = 0.6
+shader_parameter/ambient = 0.6
+shader_parameter/pulsing_lights = false
+shader_parameter/pulse_speed = 1.0
+shader_parameter/pulse_range = Vector2(0.8, 1)
+shader_parameter/wave_amp = 0.03
+shader_parameter/wave_freq = 5.0
+shader_parameter/wave_speed = 10.0
+shader_parameter/edge_softness = 0.08
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4whrn"]
+shader = ExtResource("2_1biii")
+shader_parameter/fill_ratio = 1.0
+shader_parameter/fill_tex = ExtResource("3_k8p6i")
+shader_parameter/dissable_bg = true
+shader_parameter/light_dir = Vector2(-0.4, -0.4)
+shader_parameter/light_strength = 0.6
+shader_parameter/ambient = 0.6
+shader_parameter/dissable_lights = false
+shader_parameter/pulsing_lights = false
+shader_parameter/pulse_speed = 4.0
+shader_parameter/pulse_range = Vector2(0.95, 1.2)
+shader_parameter/wave_amp = 0.03
+shader_parameter/wave_freq = 5.0
+shader_parameter/wave_speed = 10.0
+shader_parameter/edge_softness = 0.08
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_v6kkg"]
+shader = ExtResource("7_3l2uv")
+shader_parameter/start_alpha = 0.6
+shader_parameter/fade_time = 0.2
+shader_parameter/edge_softness = 0.3
+shader_parameter/lifetime = 0.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ea027"]
+atlas = ExtResource("12_aebih")
+region = Rect2(0, 0, 295, 295)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t761s"]
+atlas = ExtResource("12_aebih")
+region = Rect2(300, 0, 295, 295)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bo0hl"]
+atlas = ExtResource("12_aebih")
+region = Rect2(600, 0, 295, 295)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_22ie2"]
+atlas = ExtResource("12_aebih")
+region = Rect2(900, 0, 295, 295)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xqfb2"]
+animations = [{
+"frames": [],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ea027")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t761s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bo0hl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_22ie2")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"shine",
+"speed": 20.0
+}]
+
+[node name="HudMana" type="Control" unique_id=1185626800 node_paths=PackedStringArray("scale_parent")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tx15x")
+scale_parent = NodePath(".")
+percentage_visual = Array[ExtResource("2_tx15x")]([SubResource("Resource_1biii"), SubResource("Resource_tx15x"), SubResource("Resource_k8p6i"), SubResource("Resource_4whrn")])
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1288000490]
+position = Vector2(224, 82)
+scale = Vector2(2, 2)
+sprite_frames = ExtResource("5_dgfs1")
+animation = &"Normal"
+autoplay = "Normal"
+frame = 3
+frame_progress = 1.0
+
+[node name="ColorMana" type="ColorRect" parent="." unique_id=645411389]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_tx15x")
+layout_mode = 0
+offset_right = 225.0
+offset_bottom = 225.0
+
+[node name="TextureMana" type="ColorRect" parent="." unique_id=2076858256]
+unique_name_in_owner = true
+visible = false
+material = SubResource("ShaderMaterial_4whrn")
+layout_mode = 0
+offset_left = -11.0
+offset_top = -13.0
+offset_right = 239.0
+offset_bottom = 237.0
+pivot_offset = Vector2(125, 125)
+
+[node name="Flash_circle" type="ColorRect" parent="." unique_id=1701903232]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_v6kkg")
+layout_mode = 0
+offset_left = -50.0
+offset_top = -50.0
+offset_right = 275.0
+offset_bottom = 275.0
+script = ExtResource("8_v6kkg")
+
+[node name="soul_fill_shine" type="AnimatedSprite2D" parent="." unique_id=1648872338]
+unique_name_in_owner = true
+position = Vector2(112.5, 112.5)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_xqfb2")
+animation = &"shine"
+autoplay = "default"
+frame = 4
+frame_progress = 1.0
+
+[node name="Orb_spawn" type="Node" parent="." unique_id=909157943]
+unique_name_in_owner = true
+script = ExtResource("10_xqfb2")
+object = ExtResource("11_xqfb2")
+
+[connection signal="setting_changed" from="." to="." method="_on_setting_changed"]

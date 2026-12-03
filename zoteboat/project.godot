@@ -16,7 +16,7 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Hollow Knight: Zoteboat"
 run/main_scene="uid://bah08g4ftmni4"
-config/features=PackedStringArray("4.6", "Forward Plus")
+config/features=PackedStringArray("4.7", "Forward Plus")
 boot_splash/image="uid://oi5thkbhgpvs"
 config/icon="uid://1frmid3gqndq"
 config/windows_native_icon="res://Game/logo/Zote shell.ico"
@@ -44,9 +44,13 @@ window/size/borderless=true
 window/stretch/mode="canvas_items"
 mouse_cursor/custom_image="uid://dfwb7kn6y85l5"
 
+[dotnet]
+
+project/assembly_name="Hollow Knight- Zoteboat"
+
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/godot_state_charts/plugin.cfg")
+enabled=PackedStringArray("res://addons/editor_stats/plugin.cfg", "res://addons/godot_state_charts/plugin.cfg")
 
 [global_group]
 

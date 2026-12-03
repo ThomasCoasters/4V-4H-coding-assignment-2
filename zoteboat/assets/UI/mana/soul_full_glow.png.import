@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1wdgjn2qcw0l"
-path="res://.godot/imported/mana full.png-c192b575a591f62ec42b038e8b84f560.ctex"
+uid="uid://c8b8ue6f2k72c"
+path="res://.godot/imported/soul_full_glow.png-3c557b1e041460b362ab0c6a67c2befa.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/UI/mana/mana full.png"
-dest_files=["res://.godot/imported/mana full.png-c192b575a591f62ec42b038e8b84f560.ctex"]
+source_file="res://assets/UI/mana/soul_full_glow.png"
+dest_files=["res://.godot/imported/soul_full_glow.png-3c557b1e041460b362ab0c6a67c2befa.ctex"]
 
 [params]
 

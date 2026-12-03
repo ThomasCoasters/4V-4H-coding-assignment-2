@@ -283,7 +283,9 @@ texture_filter = 1
 position = Vector2(140.74072, 170.37033)
 scale = Vector2(5.5, 5.5)
 sprite_frames = SubResource("SpriteFrames_yh1pf")
-animation = &"shine"
+animation = &"full"
 autoplay = "shine"
+frame = 2
+frame_progress = 1.0
 
 [connection signal="animation_finished" from="hearth" to="." method="_on_hearth_animation_finished"]
